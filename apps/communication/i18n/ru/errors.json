@@ -1,0 +1,27 @@
+{
+    "LIB_ONE_NOT_FOUND": "Ресурс по вашему запросу не был найден",
+    "LIB_UPDATE_NOT_FOUND": "Ресурс не удалось обновить, так как он не был найден",
+    "LIB_REMOVE_NOT_FOUND": "Ресурс не удалось удалить, так как он не был найден",
+    "LIB_NOT_SUPPORTED":"Этот метод не поддерживается для данного объекта",
+    
+    "AVATAR": "изображение профиля",
+    "UPDATE_OPERATION": "обновление",
+    "EMAIL": "E-mail",
+
+    "OPERATION":"Не удалось выполнить операцию `{operation}`. ",
+    "OBJECT":"Объект `{object_res}`. ",
+
+    "PLATFORM_WAS_CONNECTED": "Данный `{game_resource}` ранее был подключен другим пользователем",
+    "BAD_REQUEST_E": "Не удалось выполнить операцию. Повторите запрос позже. Error:`{error_message}`",
+    "BAD_REQUEST_DEF": "Не удалось выполнить операцию. Повторите запрос позже",
+    "RESORS_EXIST": "$t({resours}): `{resours_name}` уже зарегистрирована на портале",
+    "UNAUTORIZED": "Неправильная почта/никнейм или пароль. Попробуйте ещё раз",
+    "VERIFIED_PROB": "Произошла ошибка при попытке верифицировать пользователя",
+    "INV_INDENTITY" : "Возникла ошибка при попытке идентификации пользователя",
+
+    "BAD_REQUEST": "$t(errors.OPERATION, {{ \"operation\": \"{operation}\" }})$t(errors.OBJECT, {{ \"object_res\": \"{object_res}\" }})Пожалуйста, повторите операцию",
+    "NOT_FOUND": "Объект `$t({object_tran})` по запросу `{request}` не найден",
+    "FILE_NOT_UPLOAD": "Файл `$t({image})` не был загружен",
+    "FILES_NOT_UPLOAD": "Ни один из файлов не был загружен",
+    "DUBLICATE": " Объект `$t({object_tran})` c названием `{dublicate}` уже существует в БД"
+}

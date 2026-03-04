@@ -1,0 +1,29 @@
+replicaCount: 1
+namespace: ""
+image: ""
+
+ghcr:
+  secretName: ghcr-secret
+
+service:
+  name: news
+  type: ClusterIP
+  port: 3003
+
+config:
+  envsScr: baks-news-dev-scr
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

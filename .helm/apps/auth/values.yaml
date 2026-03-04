@@ -1,0 +1,39 @@
+replicaCount: 1
+namespace: ""
+image: ""
+
+
+ghcr:
+  secretName: ghcr-secret
+
+service:
+  name: auth
+  type: ClusterIP
+  port: 3001
+
+config:
+  envsScr: baks-auth-dev-scr
+
+# livenessProbe:
+#   httpGet:
+#     path: /
+#     port: http
+# readinessProbe:
+#   httpGet:
+#     path: /
+#     port: http
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

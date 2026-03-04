@@ -1,0 +1,28 @@
+{
+    "LIB_ONE_NOT_FOUND": "The resource requested was not found",
+    "LIB_UPDATE_NOT_FOUND": "The resource could not be updated as it was not found",
+    "LIB_REMOVE_NOT_FOUND": "The resource could not be removed as it was not found",
+    "LIB_NOT_SUPPORTED":"This method is not supported for this object",
+    
+    "AVATAR": "profile Picture",
+    "IMAGE": "image",
+    "UPDATE_OPERATION": "update",
+    "EMAIL": "E-mail",
+
+    "OPERATION":"Failed to perform operation `{operation}`. ",
+    "OBJECT":"Object `{object_res}`. ",
+
+    "PLATFORM_WAS_CONNECTED": "This `{game_resource}` was previously connected by another user",
+    "BAD_REQUEST_E": "Failed to perform operation. Please try again later. Error:`{error_message}`",
+    "BAD_REQUEST_DEF": "Failed to perform operation. Please try again later",
+    "RESORS_EXIST": "$t({resours}): `{resours_name}` is already registered on the portal",
+    "UNAUTORIZED": "Incorrect email/username or password. Please try again",
+    "VERIFIED_PROB": "An error occurred while attempting to verify the user",
+    "INV_INDENTITY" : "An error occurred while attempting to identify the user",
+
+    "BAD_REQUEST": "$t(errors.OPERATION, {{ \"operation\": \"{operation}\" }})$t(errors.OBJECT, {{ \"object_res\": \"{object_res}\" }})Please try the operation again",
+    "NOT_FOUND": "The object `$t({object_tran})` requested by `{request}` was not found",
+    "FILE_NOT_UPLOAD": "File `$t({image})` was not uploaded",
+    "FILES_NOT_UPLOAD": "None of the files were uploaded",
+    "DUBLICATE": "The object `$t({object_tran})` with the name `{dublicate}` already exists in the database"
+}

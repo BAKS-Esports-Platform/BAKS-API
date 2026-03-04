@@ -1,0 +1,137 @@
+{
+    "USER_NICKNAME": "nickname",
+    "EMAIL": "E-mail",
+    "PASSWORDS": "passwords",
+    "ORG_INVITE": "organization invitation",
+    "PRIVATE_TOUR": "private tournament",
+    "SETTING_ID": "settings ID",
+    "ORGANIZATOR_ID": "organizer link",
+    "TOURNAMENT_NAME": "tournament name",
+    "TOURNAMENT_ADMIN": "tournament administrator",
+    "TOURNAMENT_ADMIN_COM": "administrator's comment",
+    "ORGANIZATOR_CONTACT": "organizer contact information",
+    "ORG_FULL_NAME": "organizer representative name",
+    "ORGANIZATOR_ROLE": "organizer representative role",
+    "ORGANIZATOR_PORTFOLIO": "organizer portfolio",
+    "ORGANIZATOR_SOCIAL": "organizer social networks",
+    "ORGANIZATOR_AVATAR": "organizer profile image",
+    "ORGANIZATOR_HEADER": "organizer profile header image",
+    "TOURNAMENT_ORGANIZATOR_NAME": "tournament organizer name",
+    "NOT_NESTED_FORMAT": "Array elements do not match the filter requirement",
+    "ABSTRACT_NAME_DTO": "variable name",
+    "ABSTRACT_ID_DTO": "variable ID",
+    "ABSTRACT_AUTHOR_DTO": "variable author",
+    "ABSTRACT_DESCRIPTION_DTO": "variable description",
+    "TOUR_FEE": "entry fee",
+    "ABSTRACT_SERVER_DTO": "server variable value",
+    "ABSTRACT_ADMIN_COMMENT_DTO": "administrator comment",
+    "ABSTRACT_STATUS_DTO": "variable status",
+    "ORG_INFO": "organizer contact information",
+    "TOURNAMNET_REGIONS": "regions of competition",
+    "TOURNAMNET_ADMINS": "profile administrators",
+    "DUTY_FORMAT": "game mode",
+    "TOURNAMENT_GAMES": "tournament disciplines",
+    "OPTIONAL_DESCRIPTION": "custom description",
+    "MAX_PARTICIPANTS": "tournament participants count",
+    "END_REG_TIME": "end date of tournament registration",
+    "START_AT_TIME": "start date of tournament",
+    "PARTICIPANTS_REGION": "participant regions",
+    "ORGANIZATOR_DESCRIPTION": "organizer profile description",
+    "GROUP_STAGE": "group stage bracket format",
+    "GROUP_STAGE_MATCHES": "group stage matches format",
+    "PLAYOFF_STAGE": "Play-off bracket format",
+    "PLAYOFF_STAGE_MATCHES": "Play-off matches format",
+    "TOURNAMENT_PREVIEW_IMAGE": "tournament image",
+    "LANGUAGE": "language",
+    "FILE_TAGS": "tags",
+    "PRIZE_POOL": "prize places",
+    "TEAM_NUMBER": "number of participating teams",
+    "CUS_COMMENT": "custom comment",
+    "TOURNAMENT_DESCRIPTION": "tournament description",
+    "TOURNAMENT_TEXT": "tournament page text",
+    "NOT_NUMBER": {
+        "DEFAULT": "The `{property}` parameter must be of NUMBER format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of NUMBER format"
+    },
+    "NOT_NUMBER_NESTED": {
+        "DEFAULT": "Values of `{property}` must be of NUMBER format",
+        "TRANSLATED": "Values of `$t({prop})` must be of NUMBER format"
+    },
+    "NOT_DECIMAL": {
+        "DEFAULT": "The `{property}` parameter must be of DECIMAL format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of DECIMAL format"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT": "The `{property}` parameter must be of BOOLEAN format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of BOOLEAN format"
+    },
+    "NOT_INSTANCE": {
+        "DEFAULT": "The `{property}` parameter must be an object",
+        "TRANSLATED": "The `$t({prop})` parameter must be an object"
+    },
+    "NOT_EMPTY": {
+        "DEFAULT": "The `{property}` parameter cannot be empty",
+        "TRANSLATED": "The `$t({prop})` parameter cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "The `{property}` parameter must be of STRING format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of STRING format"
+    },
+    "NOT_STRING_NUMBER": {
+        "DEFAULT": "The `{property}` parameter must be of NUMBER format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of NUMBER format"
+    },
+    "DATE_NOT_STRING": {
+        "DEFAULT": "The `{property}` parameter must be in the format `2011-10-05T14:48:00.000Z`",
+        "TRANSLATED": "The `$t({prop})` parameter must be in the format `2011-10-05T14:48:00.000Z`"
+    },
+    "DATE_NOT_AFTER": {
+        "CURRENT": "`$t({prop})` must be after the current date",
+        "COMPARE": "`$t({prop})` must be after `$t({check})`"
+    },
+    "NOT_EMAIL": "E-mail does not match the format *@*.*",
+    "NOT_ARRAY": {
+        "DEFAULT": "The `{property}` parameters must be of ARRAY format",
+        "TRANSLATED": "The `$t({prop})` parameters must be of ARRAY format"
+    },
+    "NOT_UNIQUE_ARRAY": {
+        "DEFAULT": "The `{property}` parameters must be unique",
+        "TRANSLATED": "The `$t({prop})` parameters must be unique"
+    },
+    "NOT_EMPTY_ARRAY": {
+        "DEFAULT": "The `{property}` parameter must contain one or more elements",
+        "TRANSLATED": "The `$t({prop})` parameter must contain one or more elements"
+    },
+    "MAX": {
+        "DEFAULT": "The `{property}` parameter must be less than {constraints.0}",
+        "TRANSLATED": "The `$t({prop})` parameter must be less than {constraints.0}"
+    },
+    "IS_JSON_OBJ_STRING": {
+        "DEFAULT": "The `{property}` parameter must be a string containing a valid JSON object",
+        "TRANSLATED": "The `$t({property})` parameter must be a string containing a valid JSON object"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT": "The `{property}` parameter must be a string in JSON array format",
+        "TRANSLATED": "The `$t({property})` parameter must be a string in JSON array format"
+    },
+    "NOT_ENUM": "The `$t({prop})` parameter must be from the list of valid values: `{message}`",
+    "NOT_ENUM_DEFAULT": "The parameter must be from the list of valid values: `{message}`",
+    "POWER": {
+        "DEFAULT": "Parameter `{property}` must be a multiple of {pow}",
+        "TRANSLATED": "Parameter `$t({prop})` must be a multiple of {pow}"
+    },
+    "MIN": {
+        "DEFAULT": "Parameter `{property}` must be greater than {constraints.0}",
+        "TRANSLATED": "Parameter `$t({prop})` must be greater than {constraints.0}"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "Array `{property}` must contain no more than {constraints.0} elements",
+        "TRANSLATED": "Array `$t({prop})` must contain no more than {constraints.0} elements"
+    },
+    "VALIDFATE_OR_REJECT": "One or more objects failed validation. Error report: {error}"
+}
+
+
+
+
+

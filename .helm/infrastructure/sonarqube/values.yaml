@@ -1,0 +1,23 @@
+replicaCount: 1
+namespace: "baks-dev"
+image: "sonarqube:latest"
+
+
+service:
+  type: ClusterIP
+  port: 9000
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

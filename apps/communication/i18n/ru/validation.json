@@ -1,0 +1,30 @@
+{
+    "USER_NICKNAME":"Никнейм",
+    "PASSWORDS": "Пароли",
+    
+    "LANGUAGE":"Язык",
+    "FILE_TAGS": "Тэги",
+    "CUS_COMMENT": "Пользовательский комментарий",
+
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметры `{property}` должны быть формата ARRAY",
+        "TRANSLATED": "Параметры `$t({prop})` должны быть формата ARRAY"
+    },
+    "NOT_ENUM_LANG": "Параметр `$t(validation.LANGUAGE)` должен быть из списка допустимых языков: `{message}`",
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее {constraints.0} символов"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "Массив `{property}` должен содержать не более {constraints.0} элементов",
+        "TRANSLATED": "Массив `$t({prop})` должен содержать не более {constraints.0} элементов"
+    }
+}

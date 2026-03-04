@@ -1,0 +1,28 @@
+{
+    "LIB_ONE_NOT_FOUND": "Ресурс по вашему запросу не был найден",
+    "LIB_UPDATE_NOT_FOUND": "Ресурс не удалось обновить, так как он не был найден",
+    "LIB_REMOVE_NOT_FOUND": "Ресурс не удалось удалить, так как он не был найден",
+    "LIB_NOT_SUPPORTED":"Этот метод не поддерживается для данного объекта",
+    
+    "UPDATE_OPERATION": "обновление",
+    "TRANS_KEY": "ключ перевода",
+    "JSON_CREATE": "создание JSON",
+
+    "OPERATION":"Не удалось выполнить операцию `{operation}`",
+    "OPERATION_TRANS":"Не удалось выполнить операцию $t({operation})",
+    "OBJECT":"Объект `{object_res}`. ",
+
+    "BAD_REQUEST_E": "Не удалось выполнить операцию. Повторите запрос позже. Error:`{error_message}`",
+    "BAD_REQUEST_DEF": "Не удалось выполнить операцию. Повторите запрос позже",
+    "RESORS_EXIST": "$t({resours}): `{resours_name}` уже зарегистрирована на портале",
+    "UNAUTORIZED": "Неправильная почта/никнейм или пароль. Попробуйте ещё раз",
+    "VERIFIED_PROB": "Произошла ошибка при попытке верифицировать пользователя",
+    "INV_INDENTITY" : "Возникла ошибка при попытке идентификации пользователя",
+
+    "BAD_REQUEST": "$t(errors.OPERATION, {{ \"operation\": \"{operation}\" }})$t(errors.OBJECT, {{ \"object_res\": \"{object_res}\" }})Пожалуйста, повторите операцию",
+
+    "TABLE_NOT_EXIST": "Таблица .csv не найдена в хранилище",
+    "NOT_FOUND": "Объект `$t({object_tran})` по запросу `{request}` не найден",
+    "DUBLICATE": "Объект `$t({object_tran}): {dublicate}` уже существует в БД",
+    "WRONG_DATA": "Заголовки или данные в таблице заполненны неверно"
+}

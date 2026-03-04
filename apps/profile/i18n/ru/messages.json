@@ -1,0 +1,4 @@
+{
+    "PLATFORM_AUTH_SUCCESS": "Аккаунт `{game_resource}` успешно подключен",
+    "AUTH_SUCCESS": "Пользователь успешно зарегистрирован"
+}

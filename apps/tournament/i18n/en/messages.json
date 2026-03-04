@@ -1,0 +1,5 @@
+{
+    "PLATFORM_AUTH_SUCCESS": "Account `{game_resource}` successfully connected",
+    "OPERATION_SUCCESS": "Operation completed successfully",
+    "OPERATION_DENIED": "Operation denied"
+}

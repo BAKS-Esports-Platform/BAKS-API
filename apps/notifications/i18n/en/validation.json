@@ -1,0 +1,29 @@
+{
+    "GAME_NAME": "Game",
+    "NEWS_CATEGORY": "Category",
+    "NEWS_TITLE": "Title",
+    "NEWS_DESCRIPTION": "Description",
+    "NEWS_TEXT": "News text",
+    "SEO_DESC": "SEO description",
+    "SEO_TAGS": "SEO tags",
+    "SEO_TITLE": "SEO title",
+    "LANGUAGE": "Language",
+    "GAME_DESCRIPTION": "Description",
+    "NOT_EMPTY": {
+        "DEFAULT": "The `{property}` field cannot be empty",
+        "TRANSLATED": "The `$t({prop})` field cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "The `{property}` field must be in STRING format",
+        "TRANSLATED": "The `$t({prop})` field must be in STRING format"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "The `{property}` field must be in ARRAY format",
+        "TRANSLATED": "The `$t({prop})` field must be in ARRAY format"
+    },
+    "NOT_ENUM_LANG": "The `$t(validation.LANGUAGE)` field must be from the list of valid languages: `{message}`",
+    "MAX": {
+        "DEFAULT": "The `{property}` field must be less than {constraints.0} characters",
+        "TRANSLATED": "The `$t({prop})` field must be less than {constraints.0} characters"
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "LIB_SOCIAL_SITE": "social network",
+    "LIB_SOCIAL_SITE_LINK": "social network profile link",
+    "LIB_GAME_SERVER_REGION": "game server region",
+    "LIB_PREFER_LANGUAGE": "platform language",
+
+    "NOT_SOCIAL_MEDIA": "The link you provided is not valid for the specified social network",
+    "PERSONAL_INFO": "show personal information",
+
+    "SOCIAL_MEDIA_LIST": "list of social networks",
+    "USER_NICKNAME": "nickname",
+    "USER_HEADER": "profile images",
+    "PASSWORDS": "passwords",
+    "PASSWORDS_OLD_NEW": "current and new passwords",
+
+    "GAME_NAME": "game name",
+    "EMAIL": "E-mail",
+    "LANGUAGE": "language",
+    "ADDRESS": "address",
+    "NEW_PASS": "new password",
+    "DESCRIPTION": "description",
+    "CONF_PASSWORD": "confirm password",
+
+    "SOCIAL_MEDIA": "social networks",
+    "NOT_VALID_PHONE_NUMBER": "Your phone number must comply with standards and contain only digits, for example: +1234567890",
+    "NOT_STRONG_PASSWORD": "Your `Password` must be at least 8 characters long and contain one digit and one uppercase letter",
+    "NOT_MATCH": "The entered `{prop}` do not match",
+    "NOT_VALID_TIMEZONE": "You entered an invalid timezone. Please specify a correct timezone",
+    "NOT_MISMATCH": "The entered `{prop}` must be different",
+    "NOT_ENUM_DEF": "The `{property}` parameter must be one of the following valid values: `{message}`",
+    "NOT_EMAIL": "The information `{value}` you entered does not match the email format",
+
+    "NOT_EMPTY": {
+        "DEFAULT": "The `{property}` parameter cannot be empty",
+        "TRANSLATED": "The `$t({prop})` parameter cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "The `{property}` parameter must be of STRING format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of STRING format"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "The `{property}` parameter must be of ARRAY format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of ARRAY format"
+    },
+    "NOT_ENUM_LANG": "The `$t(validation.LANGUAGE)` parameter must be one of the following valid languages: `{message}`",
+    "MAX": {
+        "DEFAULT": "The `{property}` parameter must contain fewer than {constraints.0} characters",
+        "TRANSLATED": "The `$t({prop})` parameter must contain fewer than {constraints.0} characters"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "The `{property}` array must contain no more than {constraints.0} elements",
+        "TRANSLATED": "The `$t({prop})` array must contain no more than {constraints.0} elements"
+    },
+    "NOT_ENUM": {
+        "DEFAULT": "The `{property}` parameter must be one of the following valid values: `{message}`",
+        "TRANSLATED": "The `$t({prop})` parameter must be one of the following valid values: `{message}`"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT": "The `{property}` parameter must be of NUMBER format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of NUMBER format"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT": "The `{property}` parameter must be of BOOLEAN format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of BOOLEAN format"
+    }
+}

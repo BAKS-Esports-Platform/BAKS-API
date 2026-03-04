@@ -1,0 +1,13 @@
+export const AUTH_SERVICE = 'auth';
+export const NOTIFICATION_SERVICE = 'notifications';
+export const SOCIAL_SERVICE = 'social';
+export const TOURNAMENT_SERVICE = 'tournament';
+export const TOURNAMENT_GAMES_SERVICE = 'tournament_games';
+export const TEAM_SERVICE = 'team';
+export const STORAGE_SERVICE = 'storage';
+export const COMMUNICATION_SERVICE = 'communication';
+export const GAMES_SERVICE = 'games';
+export const RATING_SERVICE = 'rating';
+export const HISTORY_SERVICE = 'history';
+export const PROFILE_SERVICE = 'profile';
+export const PERMISSION_SERVICE = 'permission';

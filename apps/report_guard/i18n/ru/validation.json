@@ -1,0 +1,72 @@
+{
+    "NOTE": "описание инцидента",
+    "REASON": "причина",
+    "APP": "приложение",
+    "CONFIRMED": "подтверждение",
+    "COMPLAINER": "жалобщик",
+    "USER": "пользователь",
+    "SUSPECTS": "подозреваемые",
+    "APPLICATION": "приложение",
+    "PRIORITY": "приоритет",
+    "RESOURS": "ресурс",
+    "SLUG": "slug",
+    "LOBBYUID": "UID лобби",
+    "DATE_TO": "дата до",
+    "DATE_FROM": "дата от",
+    "CALENDAR": "диапазон дат",
+
+    "NOT_EMAIL": "Введенная вами информация `{value}` не является корректным форматом email",
+    "NOT_VALID_APP_OP": "Неверная операция {property} для приложения",
+    "NOT_EMPTY": {
+        "DEFAULT": "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "Параметр `{property}` должен быть типа STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть типа STRING"
+    },
+    "NOT_DATE_STRING": {
+        "DEFAULT": "Параметр {property} должен быть в формате ISO 8601",
+        "TRANSLATED": "Параметр $t({prop}) должен быть в формате ISO 8601"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметры `{property}` должны быть типа ARRAY",
+        "TRANSLATED": "Параметры `$t({prop})` должны быть типа ARRAY"
+    },
+    "MIN": {
+        "DEFAULT": "Параметр `{property}` должен быть больше чем {constraints.0}",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть больше чем {constraints.0}"
+    },
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать меньше чем {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать меньше чем {constraints.0} символов"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "Массив `{property}` не должен содержать более {constraints.0} элементов",
+        "TRANSLATED": "Массив `$t({prop})` не должен содержать более {constraints.0} элементов"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT": "Параметр `{property}` должен быть строкой в формате JSON массива",
+        "TRANSLATED": "Параметр `$t({property})` должен быть строкой в формате JSON массива"
+    },
+    "DATE_NOT_STRING": {
+        "DEFAULT": "Дата `{property}` должна быть в формате `2011-10-05T14:48:00.000Z`",
+        "TRANSLATED": "Дата `$t({prop})` должна быть в формате `2011-10-05T14:48:00.000Z`"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT": "Параметр `{property}` должен быть типа NUMBER",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть типа NUMBER"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT": "Параметр `{property}` должен быть типа BOOLEAN",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть типа BOOLEAN"
+    },
+    "NOT_URL": {
+        "DEFAULT": "Параметр `{property}` должен быть валидным URL",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть валидным URL"
+    },
+    "NOT_CONTAIN": {
+        "DEFAULT": "Параметр `{property}` должен содержать {constraints.0}",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать {constraints.0}"
+    }
+}

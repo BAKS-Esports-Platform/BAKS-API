@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: reservations
+  name: reservations
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: reservations
+  template:
+    metadata:
+      labels:
+        app: reservations
+    spec:
+      containers:
+      - image: reservations
+        name: reservations
+        imagePullPolicy: Never
+        env: 
+          - name: 'DB_HOST'
+            value: 'host.docker.internal' 
+          - name: 'DB_PORT'
+            value: '5432' 
+          - name: 'DB_USERNAME'
+            value: 'postgres'
+          - name: 'DB_PASSWORD'
+            value: '2544379' 
+          - name: 'DB_DATABASE'
+            value: 'sleepr' 
+          - name: 'AUTH_TCP_PORT'
+            value: '3002' 
+          - name: 'AUTH_TCP_HOST'
+            value: 'auth' 
+          - name: 'RABBITMQ_URI'
+            value: 'amqp://cyber:2544379qwer@rabbitmq:5672' 

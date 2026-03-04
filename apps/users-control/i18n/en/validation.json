@@ -1,0 +1,52 @@
+{
+    "NOT_EMPTY": {
+        "DEFAULT": "The `{property}` parameter cannot be empty",
+        "TRANSLATED": "The `$t({prop})` parameter cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "The `{property}` parameter must be of STRING format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of STRING format"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "The `{property}` parameter must be of ARRAY format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of ARRAY format"
+    },
+    "NOT_ENUM_LANG": "The `$t(validation.LANGUAGE)` parameter must be one of the following valid languages: `{message}`",
+
+    "MAX_ARRAY": {
+        "DEFAULT": "The `{property}` array must contain no more than {constraints.0} elements",
+        "TRANSLATED": "The `$t({prop})` array must contain no more than {constraints.0} elements"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT": "The `{property}` parameter must be a string in JSON array format with regex",
+        "TRANSLATED": "The `$t({property})` parameter must be a string in JSON array format with regex"
+    },    
+    "NOT_ENUM": {
+        "DEFAULT": "The `{property}` parameter must be one of the following valid values: `{message}`",
+        "TRANSLATED": "The `$t({prop})` parameter must be one of the following valid values: `{message}`"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT": "The `{property}` parameter must be of NUMBER format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of NUMBER format"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT": "The `{property}` parameter must be of BOOLEAN format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of BOOLEAN format"
+    },
+    "NOT_INSTANCE": {
+        "DEFAULT": "The `{property}` parameter must be an object",
+        "TRANSLATED": "The `$t({prop})` parameter must be an object"
+    },
+    "NOT_UNIQUE_ARRAY": {
+        "DEFAULT": "The `{property}` parameters must be unique",
+        "TRANSLATED": "The `$t({prop})` parameters must be unique"
+    },
+    "MIN": {
+        "DEFAULT": "Parameter `{property}` must be greater than {constraints.0}",
+        "TRANSLATED": "Parameter `$t({prop})` must be greater than {constraints.0}"
+    },
+    "MAX": {
+        "DEFAULT": "Parameter `{property}` must be less than {constraints.0}",
+        "TRANSLATED": "Parameter `$t({prop})` must be less than {constraints.0}"
+    }
+}

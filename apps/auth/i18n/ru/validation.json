@@ -1,0 +1,67 @@
+{
+    "LIB_SOCIAL_SITE": "социальная сеть",
+    "LIB_SOCIAL_SITE_LINK": "ccылка профиля социальной сети",
+    "LIB_GAME_SERVER_REGION": "регион игры",
+    "LIB_PREFER_LANGUAGE": "язык платформы",
+
+    "NOT_SOCIAL_MEDIA": "Ссылка, которую вы предоставили, не является действительной для указанной вами социальной сети",
+    "PERSONAL_INFO": "показать персональную информация", 
+
+    "SOCIAL_MEDIA_LIST": "список социальных сетей",
+    "USER_NICKNAME":"никнейм",
+    "USER_HEADER":"изображения профиля",
+    "PASSWORDS": "пароли",
+    "PASSWORD": "пароль",
+    "PASSWORDS_OLD_NEW": "текущий и новый пароли",
+    
+    "GAME_NAME":"название игры",
+    "EMAIL": "E-mail",
+    "LANGUAGE":"язык",
+    "ADDRESS": "адрес",
+    "NEW_PASS": "новый пароль",
+    "DESCRIPTION": "описание",
+    "CONF_PASSWORD": "подтверждающий пароля",
+
+    "SOCIAL_MEDIA": "социальные сети",
+    "NOT_VALID_PHONE_NUMBER": "Ваш номер телефона должен соответствовать стандартам и содержать только цифры, например: +1234567890",
+    "NOT_STRONG_PASSWORD": "Ваш `Пароль` должен быть не короче 8 символов и содержать одну цифру и одну заглавную букву",
+    "NOT_MATCH": "Введенные вами `$t({prop})` не совпадают", 
+    "NOT_VALID_TIMEZONE":"Вы ввели недопустимый часовой пояс (timezone). Пожалуйста, укажите правильный часовой пояс",   
+    "NOT_MISMATCH": "Введенные вами `$t({prop})` должны отличаться",
+    "NOT_ENUM_DEF": "Параметр `{property}` должен быть из списка допустимых значений: `{message}`",
+    "NOT_EMAIL": "Введенная вами информация `{value}` не соответвует формату почты",
+
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметр `{property}` должен быть формата ARRAY",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата ARRAY"
+    },
+    "NOT_ENUM_LANG": "Параметр `$t(validation.LANGUAGE)` должен быть из списка допустимых языков: `{message}`",
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее {constraints.0} символов"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "Массив `{property}` должен содержать не более {constraints.0} элементов",
+        "TRANSLATED": "Массив `$t({prop})` должен содержать не более {constraints.0} элементов"
+    },
+    "NOT_ENUM": {
+        "DEFAULT":"Параметр `{property}` должен быть из списка допустимых значений: `{message}`", 
+        "TRANSLATED": "Параметр `$t({prop})` должен быть из списка допустимых значений: `{message}`"
+    } ,
+    "NOT_NUMBER": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата NUMBER",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата NUMBER"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата BOOLEAN",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата BOOLEAN"
+    }
+}

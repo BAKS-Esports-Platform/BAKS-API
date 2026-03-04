@@ -1,0 +1,59 @@
+{
+    "USER_NICKNAME": "nickname",
+    "USER_ID": "user ID",
+    "PASSWORDS": "password",
+    "TEAM_NAME": "team name",
+    "TEAM_INVITE": "team invitation",
+    "SEARCH_TEAM": "search for team players",
+    "SEARCH_TEAM_DESC": "description for searching team players",
+    "SEARCH_TEAM_TEXT": "text for searching team players",
+    "TEAM_OPERATION": "team management",
+    "TEAM_DESCRIPTION": "team description",
+
+    "CUS_COMMENT": "custom comment",
+    "TOURNAMENT_ORGANIZATOR_SLUG": "tournament organizer SLUG",
+
+    "TEAM_DUTY_FORMAT": "team format",
+    "TEAM_GAME": "game",
+    "TEAM_REGION": "game region",
+    "TEAM_ROLE": "team role",
+
+    "NOT_NUMBER": {
+        "DEFAULT": "The `{property}` parameter must be of NUMBER format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of NUMBER format"
+    },
+    "NOT_NUMBER_NESTED": {
+        "DEFAULT": "Values of `{property}` must be of NUMBER format",
+        "TRANSLATED": "Values of `$t({prop})` must be of NUMBER format"
+    },
+    "NOT_EMPTY": {
+        "DEFAULT": "The `{property}` parameter cannot be empty",
+        "TRANSLATED": "The `$t({prop})` parameter cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "The `{property}` parameter must be of STRING format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of STRING format"
+    },
+    "NOT_ENUM_LANG": "The `$t(validation.LANGUAGE)` parameter must be one of the following valid languages: `{message}`",
+    "NOT_ENUM_DEFAULT": "The parameter must be one of the following valid values: `{message}`",
+    "NOT_ENUM": "The `$t({prop})` parameter must be one of the following valid values: `{message}`",
+    "NOT_BOOLEAN": "The `$t({prop})` parameter must be of BOOLEAN format",
+    "MAX": {
+        "DEFAULT": "The `{property}` parameter must contain fewer than {constraints.0} characters",
+        "TRANSLATED": "The `$t({prop})` parameter must contain fewer than {constraints.0} characters"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "The `{property}` parameter must be of ARRAY format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of ARRAY format"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "The array `{property}` must contain no more than {constraints.0} elements",
+        "TRANSLATED": "The array `$t({prop})` must contain no more than {constraints.0} elements"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT": "The `{property}` parameter must be a string in JSON array format",
+        "TRANSLATED": "The `$t({property})` parameter must be a string in JSON array format"
+    },    
+    "ARRAY_NOT_UNIQUE": "Elements must be unique",
+    "ARRAY_NOT_EMPTY": "The array must not be empty"
+}

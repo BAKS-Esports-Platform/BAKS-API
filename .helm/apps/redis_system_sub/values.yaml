@@ -1,0 +1,24 @@
+replicaCount: 1
+namespace: ""
+image: ""
+
+ghcr:
+  secretName: ghcr-secret
+
+config:
+  envsScr: baks-redis-system-sub-dev-scr
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

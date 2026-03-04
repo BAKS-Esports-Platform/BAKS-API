@@ -1,0 +1,30 @@
+{
+    "LANGUAGE": "language",
+    "CUS_COMMENT": "user comment",
+    "CSV_RES": "*.CSV",
+    "TRANS_KEY": "translation key",
+    "TRANS_EN": "English translation",
+    "TRANS_RU": "Russian translation",
+    "CSV_TYPE": "table type",
+
+    "NOT_EMPTY": {
+        "DEFAULT": "Parameter `{property}` cannot be empty",
+        "TRANSLATED": "Parameter `$t({prop})` cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "Parameter `{property}` must be of type STRING",
+        "TRANSLATED": "Parameter `$t({prop})` must be of type STRING"
+    },
+    "MAX": {
+        "DEFAULT": "Parameter `{property}` must be less than {constraints.0} characters",
+        "TRANSLATED": "Parameter `$t({prop})` must be less than {constraints.0} characters"
+    },
+    "CONTAINS": {
+        "DEFAULT": "File path `{property}` must contain `{constraints.0}`",
+        "TRANSLATED": "File path `$t({prop})` must contain `{constraints.0}`"
+    },
+    "NOT_ENUM": {
+        "DEFAULT": "Parameter `{property}` must be from the list of allowed values: `{message}`",
+        "TRANSLATED": "Parameter `$t({prop})` must be from the list of allowed values: `{message}`"
+    }
+}

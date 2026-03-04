@@ -1,0 +1,136 @@
+{
+    "USER_NICKNAME":"никнейм",
+    "PUBLISH": "публикация",
+    "EMAIL":"E-mail",
+    "PASSWORDS": "пароли",
+    "ORG_INVITE": "приглашение в организацию",
+    "PRIVATE_TOUR":"приватный турнир",
+    "SETTING_ID": "ID настроек",
+    "ORGANIZATOR_ID": "сcылка организатора",
+    "TOURNAMENT_NAME":"название турнира",
+    "TOURNAMENT_ADMIN":"ответственный администратор",
+    "TOURNAMENT_ADMIN_COM":"администраторский комментарий",
+    "ORGANIZATOR_CONTACT":"контактная информация организатора",
+    "ORG_FULL_NAME":"имя представителя организатора",
+    "ORGANIZATOR_ROLE":"роль представителя организатора",
+    "ORGANIZATOR_PORTFOLIO":"портфолио организатора",
+    "ORGANIZATOR_SOCIAL":"социальные сети организатора",
+    "ORGANIZATOR_AVATAR":"изображение профиля организатора",
+    "ORGANIZATOR_HEADER":"изображение для шапки профиля организатора",
+    "TOURNAMENT_ORGANIZATOR_NAME":"название турнирного организатора",
+
+    "NOT_NESTED_FORMAT": "Элементы массива не соответствуют требованию фильтра",
+    "ABSTRACT_NAME_DTO":"имя переменой",
+    "ABSTRACT_ID_DTO":"ID переменой",
+    "ABSTRACT_AUTHOR_DTO":"автор переменной",
+    "ABSTRACT_DESCRIPTION_DTO":"описание переменой",
+    "TOUR_FEE": "плата за вход",
+    "ABSTRACT_SERVER_DTO":"серверное значение переменой",
+    "ABSTRACT_ADMIN_COMMENT_DTO":"комментатор администратора",
+    "ABSTRACT_STATUS_DTO":"статус переменной",
+
+    "ORG_INFO":"контактная информация организатора",
+    "TOURNAMNET_REGIONS": "регионы проведения",
+    "TOURNAMNET_ADMINS": "администраторы профиля",
+
+    "DUTY_FORMAT": "режим игры",
+    "TOURNAMENT_GAMES":"турнирные дисциплины",
+    "OPTIONAL_DESCRIPTION": "пользовательское описание",
+    "MAX_PARTICIPANTS": "колличество участников турнира",
+    "END_REG_TIME":"дата конца регистрации на турнир", 
+    "START_AT_TIME":"дата начала турнира",
+    "PARTICIPANTS_REGION":"регионы участников",
+    "ORGANIZATOR_DESCRIPTION":"описание профиля организатора",
+    "GROUP_STAGE":"формат сетки групповой стадии",
+    "GROUP_STAGE_MATCHES":"формат матчей групповой стадии",
+    "PLAYOFF_STAGE":"формат сетки Play-off",
+    "PLAYOFF_STAGE_MATCHES":"формат матчей Play-off",  
+    "TOURNAMENT_PREVIEW_IMAGE":"изображение турнира",
+    "LANGUAGE":"язык",
+    "FILE_TAGS": "тэги",
+    "PRIZE_POOL": "призовые места",
+    "TEAM_NUMBER":"количество команд-участников",
+    "CUS_COMMENT": "пользовательский комментарий",
+    "TOURNAMENT_DESCRIPTION": "описание турнира ",
+    "TOURNAMENT_TEXT":"текст на странице турнира",
+    "NOT_NUMBER": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата NUMBER",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата NUMBER"
+    },
+    "NOT_NUMBER_NESTED": {
+        "DEFAULT":  "Значения `{property}` должены быть формата NUMBER",
+        "TRANSLATED": "Значения `$t({prop})` должен быть формата NUMBER"
+    },
+    "NOT_DECIMAL": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата DECIMAL",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата DECIMAL"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата BOOLEAN",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата BOOLEAN"
+    },
+    "NOT_INSTANCE": {
+        "DEFAULT":  "Параметр `{property}` должен быть объектом}",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть объектом"
+    },
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "NOT_STRING_NUMBER": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата NUMBER",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата NUMBER"
+    },
+    "DATE_NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должена быть формата `2011-10-05T14:48:00.000Z`",
+        "TRANSLATED": "Параметр `$t({prop})` должена быть формата `2011-10-05T14:48:00.000Z`"
+    },
+    "DATE_NOT_AFTER": {
+        "CURRENT":  "`$t({prop})` должна быть позже текущей",
+        "COMPARE": "`$t({prop})` должна быть позже `$t({check})`"
+    },
+    "NOT_EMAIL": "E-mail не соответсвует формату *@*.*",
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметры `{property}` должны быть формата ARRAY",
+        "TRANSLATED": "Параметры `$t({prop})` должны быть формата ARRAY"
+    },
+    "NOT_UNIQUE_ARRAY": {
+        "DEFAULT": "Параметры `{property}` должны быть уникальны",
+        "TRANSLATED": "Параметры `$t({prop})` должны быть уникальны"
+    },
+    "NOT_EMPTY_ARRAY": {
+        "DEFAULT": "Параметр `{property}` должен содержать один или более элементов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать один или более элементов"
+    },
+      "MAX": {
+        "DEFAULT": "Параметр `{property}` должен быть менее {constraints.0}",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть менее {constraints.0}"
+    },
+    "IS_JSON_OBJ_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть строкой, содержащей корректный JSON объект",
+        "TRANSLATED": "Параметр `$t({property})` должен быть строкой, содержащей корректный JSON объект"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть строкой в формате массива JSON",
+        "TRANSLATED": "Параметр `$t({property})` должен быть строкой в формате массива JSON"
+    },    
+    "NOT_ENUM": "Параметр `$t({prop})` должен быть из списка допустимых значений: `{message}`",
+    "NOT_ENUM_DEFAULT": "Параметр должен быть из списка допустимых значений: `{message}`",
+    "POWER": {
+        "DEFAULT": "Параметр `{property}` должен быть кратен {pow}",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть кратен {pow}"
+    },
+    "MIN": {
+        "DEFAULT": "Параметр `{property}` должен быть больше {constraints.0}",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть больше {constraints.0}"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "Массив `{property}` должен содержать не более {constraints.0} элементов",
+        "TRANSLATED": "Массив `$t({prop})` должен содержать не более {constraints.0} элементов"
+    },
+    "VALIDFATE_OR_REJECT": "Один или несколько объектов не прошли валидацию. Отчет об ошибке: {error}"
+}

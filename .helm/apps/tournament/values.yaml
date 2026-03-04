@@ -1,0 +1,29 @@
+replicaCount: 1
+namespace: ""
+image: ""
+
+ghcr:
+  secretName: ghcr-secret
+
+service:
+  name: tournament
+  type: ClusterIP
+  port: 3040
+
+config:
+  envsScr: baks-tournament-dev-scr
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

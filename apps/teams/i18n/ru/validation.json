@@ -1,0 +1,59 @@
+{
+    "USER_NICKNAME":"никнейм",
+    "USER_ID": "ID пользователя",
+    "PASSWORDS": "пароль",
+    "TEAM_NAME": "название команды",
+    "TEAM_INVITE": "приглашение в команду",
+    "SEARCH_TEAM": "поиск игроков в команду",
+    "SEARCH_TEAM_DESC": "описание для поиска игроков в команду",
+    "SEARCH_TEAM_TEXT": "текст для поиска игроков в команду",
+    "TEAM_OPERATION": "менеджмент команды",
+    "TEAM_DESCRIPTION": "описание команды",
+
+    "CUS_COMMENT": "пользовательский комментарий",
+    "TOURNAMENT_ORGANIZATOR_SLUG":"SLUG турнирного организатора",
+
+    "TEAM_DUTY_FORMAT": "формат команды",
+    "TEAM_GAME": "игра",
+    "TEAM_REGION": "регион игры",
+    "TEAM_ROLE": "роль в команде",
+
+    "NOT_NUMBER": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата NUMBER",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата NUMBER"
+    },
+    "NOT_NUMBER_NESTED": {
+        "DEFAULT":  "Значения `{property}` должены быть формата NUMBER",
+        "TRANSLATED": "Значения `$t({prop})` должен быть формата NUMBER"
+    },
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "NOT_ENUM_LANG": "Параметр `$t(validation.LANGUAGE)` должен быть из списка допустимых языков: `{message}`",
+    "NOT_ENUM_DEFAULT": "Параметр должен быть из списка допустимых значений: `{message}`",
+    "NOT_ENUM": "Параметр `$t({prop})` должен быть из списка допустимых значений: `{message}`",
+    "NOT_BOOLEAN": "Параметр `$t({prop})` должен быть формата BOOLEAN",
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее {constraints.0} символов"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметры `{property}` должны быть формата ARRAY",
+        "TRANSLATED": "Параметры `$t({prop})` должны быть формата ARRAY"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "Массив `{property}` должен содержать не более {constraints.0} элементов",
+        "TRANSLATED": "Массив `$t({prop})` должен содержать не более {constraints.0} элементов"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть строкой в формате массива JSON",
+        "TRANSLATED": "Параметр `$t({property})` должен быть строкой в формате массива JSON"
+    },    
+    "ARRAY_NOT_UNIQUE": "Элементы должны быть уникальными",
+    "ARRAY_NOT_EMPTY": "Массив не должен быть пустым"
+}

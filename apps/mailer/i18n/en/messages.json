@@ -1,0 +1,9 @@
+{
+
+    "PASS_RESET": "A new password has been sent to your email",
+    "NEWS_SUBSCRIBE": "Thank you for your interest",
+    "OPERATION_SUCCESS": {
+        "DEFAULT": "Operation {property} was successful",
+        "TRANSLATED": "Operation $t({prop}) was successful."
+    }
+}

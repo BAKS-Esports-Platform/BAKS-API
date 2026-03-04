@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+  <meta name="x-apple-disable-message-reformatting" />
+  <meta content="text/html; charset=UTF-8" http-equiv="Content-Type" />
+
+  <!-- Force light mode in iOS -->
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+
+  <title>{{email_title}}</title>
+  <link
+    href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* ========== RESET / BASE STYLES ========== */
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      background: #f8f8f8;
+      font-family: 'Poppins', sans-serif;
+    }
+    table,
+    td {
+      mso-table-lspace: 0;
+      mso-table-rspace: 0;
+    }
+    table {
+      border-collapse: collapse;
+      table-layout: fixed;
+      margin: 0 auto;
+    }
+    img {
+      -ms-interpolation-mode: bicubic; /* For smoother rendering in Outlook */
+    }
+
+    /* ========== LINKS IN PURPLE ========== */
+    a,
+    a:link,
+    a:visited,
+    a:hover,
+    a:focus,
+    a:active {
+      color: #953fff !important; /* Always purple */
+      text-decoration: none !important;
+    }
+    a[x-apple-data-detectors] {
+      color: #953fff !important;
+      text-decoration: none !important;
+    }
+
+    /* ========== CONTAINER ========== */
+    .email-container {
+      max-width: 600px;
+      margin: 0 auto;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ========== HEADER ========== */
+    .header {
+      background: linear-gradient(
+        90deg,
+        #0d316f,
+        #0d307d,
+        #0a2568,
+        #102e7c,
+        #0a276e,
+        #0b206e,
+        #2d3181,
+        #112a72,
+        #0c2169,
+        #0b2373,
+        #101e70,
+        #162d7c,
+        #102a70,
+        #12286d,
+        #16215d,
+        #16215d,
+        #242476
+      );
+      padding: 20px;
+      margin: 20px;
+      border-radius: 12px;
+      text-align: left;
+    }
+    .header .logo h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    /* ========== CONTENT ========== */
+    .content {
+      text-align: left;
+      margin: 20px;
+    }
+    .content .text {
+      margin: 20px;
+    }
+    .content .text h2 {
+      font-size: 22px;
+      color: #953fff;
+    }
+    .content .text p {
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 0;
+    }
+
+    /* ========== BUTTON ========== */
+    .btn-link {
+      display: block;
+      text-align: center;
+      background-color: #953fff;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      margin: 20px;
+      text-decoration: none;
+      /* The text within the button is wrapped in a <span> with .white-text, so that stays white. */
+    }
+
+    /* ========== FOOTER LINE ========== */
+    .footer-line {
+      margin-top: 20px;
+      height: 1px;
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      padding: 20px;
+      text-align: center;
+      font-size: 12px;
+      color: #777777;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media screen and (max-width: 500px) {
+      .header .logo h1 {
+        font-size: 20px;
+      }
+      .content .text h2 {
+        font-size: 20px;
+      }
+      .content .text p {
+        font-size: 14px;
+      }
+    }
+
+    /* ========== IOS GMAIL DARK MODE FIX ========== */
+    .white-text {
+      background-image: linear-gradient(#ffffff, #ffffff);
+      background-clip: text;
+      color: transparent;
+    }
+    .dark-bg {
+      background-image: linear-gradient(#0a0b13, #0a0b13);
+    }
+    .gray-bg {
+      background-image: linear-gradient(#161824, #161824);
+    }
+  </style>
+</head>
+<body class="body">
+  <center style="width: 100%; background-color: #f8f8f8; padding: 20px 0;">
+    <div class="email-container dark-bg">
+      <!-- HEADER -->
+      <div class="header">
+        <div class="logo">
+          <h1 class="white-text">{{header_text}}</h1>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="content">
+        <div class="text">
+          <h2>{{welcome_message}}</h2>
+          <p class="white-text">
+            {{content_heading}}
+            <span style="color:#ffffff;"></span>
+          </p>
+          <p class="white-text">{{content_text}}</p>
+        </div>
+        <!-- BUTTON -->
+        <a class="btn-link" href="{{action_url}}">
+          <span class="white-text">{{button_text}}</span>
+        </a>
+      </div>
+
+      <!-- DIVIDER -->
+      <div class="footer-line gray-bg"></div>
+
+      <!-- FOOTER -->
+      <div class="footer">
+        <table
+          border="0"
+          cellpadding="0"
+          cellspacing="0"
+          role="presentation"
+          width="100%"
+        >
+          <tr>
+            <td style="width: 50%; text-align: left; vertical-align: middle;">
+              <p>{{rights_reserved}}{{year}}</p>
+            </td>
+            <td style="width: 50%; text-align: right; vertical-align: middle;">
+              <a href="{{footer_image_link}}">
+                <img
+                  alt="Footer Image"
+                  src="cid:logoMain"
+                  style="max-width: 133px;"
+                />
+              </a>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </center>
+</body>
+</html>

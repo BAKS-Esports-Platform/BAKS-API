@@ -1,0 +1,33 @@
+replicaCount: 1
+namespace: ""
+image: ""
+
+ghcr:
+  secretName: ghcr-secret
+
+service:
+  name: languages
+  type: ClusterIP
+  port: 3008
+
+config:
+  envsScr: baks-languages-dev-scr
+
+storage:
+  volumePath: /home/pillar/BAKS-API/files
+
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

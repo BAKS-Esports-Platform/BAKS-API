@@ -1,0 +1,30 @@
+{ 
+    "LANGUAGE":"язык",
+    "CUS_COMMENT": "пользовательский комментарий",
+    "CSV_RES": "*.CSV",
+    "TRANS_KEY": "ключ перевода",
+    "TRANS_EN":"английский перевод",
+    "TRANS_RU":"русский перевод",
+    "CSV_TYPE": "тип таблицы",
+
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее {constraints.0} символов"
+    },
+    "CONTAINS": {
+        "DEFAULT": "Путь к файлу `{property}` должен содержать `{constraints.0}`",
+        "TRANSLATED": "Путь к файлу `$t({prop})` должен содержать `{constraints.0}`"
+    },
+    "NOT_ENUM": {
+        "DEFAULT":"Параметр `{property}` должен быть из списка допустимых значений: `{message}`", 
+        "TRANSLATED": "Параметр `$t({prop})` должен быть из списка допустимых значений: `{message}`"
+    }
+}

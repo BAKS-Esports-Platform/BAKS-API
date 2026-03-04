@@ -1,0 +1,131 @@
+name: Deploy apps
+on:
+  push:
+    tags:
+      # auth
+      - aut-*
+      #   communication
+      - com-*
+      #   games
+      - gam-*
+      #   history
+      - his-*
+      #   languages
+      - lan-*
+      #   mailer
+      - mai-*
+      # news
+      - new-*
+      # notifications
+      - ntf-*
+      # profile
+      - prf-*
+      # promotion
+      - pmt-*
+      # rating
+      - rtg-*
+      # redis_system_sub
+      - rss-*
+      # report_guard
+      - rpg-*
+      # social
+      - soc-*
+      # storage
+      - stg-*
+      # teams
+      - tms-*
+      # tournament
+      - trt-*
+      # tournament_games
+      - trg-*
+      # users-control
+      - usc-*
+
+
+env:
+  repo: ghcr.io/bak-development-group
+
+jobs:
+  build:
+    name: Build and push static
+    runs-on: ubuntu-latest
+    steps:
+      - name: Login to Docker registry
+        uses: docker/login-action@v3
+        with:
+          registry: 'ghcr.io'
+          username: '${{ secrets.GHCR_USERNAME }}'
+          password: ${{ secrets.GHCR_ACCESS_TOKEN }}
+      - name: Checkout
+        uses: actions/checkout@v5
+      
+      - name: Set environments        
+        env:
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+            chmod +x .github/run-apps.sh
+            ./.github/run-apps.sh
+          
+      - name: Set Image 
+        run: |
+            echo "APP_IMAGE=${{ env.repo }}/$(echo baks-${{ env.APP_NAME}} | tr '[:upper:]' '[:lower:]'):${{ github.ref_name }}" >> $GITHUB_ENV
+            echo "Image setted!"
+
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+      
+      - name: Build and Push
+        uses: docker/build-push-action@v6
+        with:
+          push: true
+          tags: "${{ env.APP_IMAGE }}"
+          file: apps/${{ env.APP_NAME}}/Dockerfile
+
+
+  deploy:
+    name: Deploy app
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set environments        
+        env:
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+            chmod +x .github/run-apps.sh
+            ./.github/run-apps.sh
+            
+      - name: Install Helm
+        uses: azure/setup-helm@v4.3.0
+        with:
+          version: 'v3.18.4'
+
+      - name: Configure Kubernetes access
+        uses: azure/k8s-set-context@v4
+        with:
+          method: kubeconfig
+          kubeconfig: ${{ secrets.KUBE_CONFIG }}
+
+
+      - name: Run app with helm
+        run: |
+          ns=baks-dev
+          if [[ $DEPLOY_ENV == "prod" ]]; then
+            ns=baks-prod
+            echo "Production environment not awailable!"
+            exit 1
+          fi
+
+          app_path=".helm/apps/${APP_NAME}"
+
+          if [[ -f ${app_path}/run.sh ]]; then
+            chmod +x ${app_path}/run.sh
+            ./${app_path}/run.sh $DEPLOY_ENV
+          fi
+
+          helm upgrade --install $(echo "baks-${APP_NAME}" | tr "_" "-" | tr '[:upper:]' '[:lower:]') $app_path  \
+          --set image="${{ env.repo }}/baks-$(echo ${APP_NAME} | tr '[:upper:]' '[:lower:]'):${{ github.ref_name }}"  \
+          --set namespace=$ns --debug

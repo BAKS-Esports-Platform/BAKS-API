@@ -1,0 +1,53 @@
+{
+    "USER_NICKNAME": "nickname",
+    "PASSWORDS": "passwords",
+    
+    "LANGUAGE": "language",
+    "APP": "application",
+    "TYPE": "action type",
+    "resource": "resource type",
+    "SLUG": "resource link",
+
+    "IMAGE": "image type",
+    "FILE_TAGS": "tags",
+    "CUS_COMMENT": "custom comment",
+    "TOURNAMENT_ORGANIZATOR_SLUG": "tournament organizer SLUG",
+
+
+    "NOT_VALID_APP_OP": "Invalid operation {property} for the application",
+    "NOT_EMPTY": {
+        "DEFAULT":  "The `{property}` parameter cannot be empty",
+        "TRANSLATED": "The `$t({prop})` parameter cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "The `{property}` parameter must be of STRING format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of STRING format"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "The `{property}` parameter must be of ARRAY format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of ARRAY format"
+    },
+    "NOT_ENUM_LANG": "The `$t(validation.LANGUAGE)` parameter must be one of the following valid languages: `{message}`",
+    "NOT_ENUM_DEF": "The `{property}` parameter must be one of the following valid values: `{message}`",
+    "NOT_ENUM": "The `$t({prop})` parameter must be one of the following valid values: `{message}`",
+    "MAX": {
+        "DEFAULT": "The `{property}` parameter must contain fewer than {constraints.0} characters",
+        "TRANSLATED": "The `$t({prop})` parameter must contain fewer than {constraints.0} characters"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "The array `{property}` must contain no more than {constraints.0} elements",
+        "TRANSLATED": "The array `$t({prop})` must contain no more than {constraints.0} elements"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT":  "The `{property}` parameter must be a string in JSON array format",
+        "TRANSLATED": "The `$t({property})` parameter must be a string in JSON array format"
+    },
+    "DATE_NOT_STRING": {
+        "DEFAULT":  "The date `{property}` must be in the format `2011-10-05T14:48:00.000Z`",
+        "TRANSLATED": "The date `$t({prop})` must be in the format `2011-10-05T14:48:00.000Z`"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT":  "The `{property}` parameter must be of NUMBER format",
+        "TRANSLATED": "The `$t({prop})` parameter must be of NUMBER format"
+    }
+}

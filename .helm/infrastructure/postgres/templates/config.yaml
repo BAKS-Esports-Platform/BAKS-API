@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+    name: postgres-dev-cfg
+    namespace: baks-dev
+data:
+    POSTGRES_DB: sleepr
+    POSTGRES_USER: postgres
+    POSTGRES_PASSWORD: "2544379"
+    PGDATA: "/var/lib/postgresql/data/pgdata"
+
+

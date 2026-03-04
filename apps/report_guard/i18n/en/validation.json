@@ -1,0 +1,72 @@
+{
+    "NOTE": "incident description",
+    "REASON": "reason",
+    "APP": "application",
+    "CONFIRMED": "confirmation",
+    "COMPLAINER": "complainant",
+    "USER": "user",
+    "SUSPECTS": "suspects",
+    "APPLICATION": "application",
+    "PRIORITY": "priority",
+    "RESOURS": "resource",
+    "SLUG": "slug",
+    "LOBBYUID": "lobby uid",
+    "DATE_TO": "date `to`",
+    "DATE_FROM": "date `from`",
+    "CALENDAR": "date range",
+
+    "NOT_EMAIL": "The information you entered `{value}` is not a valid email format",
+    "NOT_VALID_APP_OP": "Invalid operation {property} for the application",
+    "NOT_EMPTY": {
+        "DEFAULT": "The parameter `{property}` cannot be empty",
+        "TRANSLATED": "The parameter `$t({prop})` cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "The parameter `{property}` must be of STRING type",
+        "TRANSLATED": "The parameter `$t({prop})` must be of STRING type"
+    },
+    "NOT_DATE_STRING": {
+        "DEFAULT": "The parameter {property} must be in ISO 8601 format",
+        "TRANSLATED": "The parameter $t({prop}) must be in ISO 8601 format"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "The parameters `{property}` must be of ARRAY type",
+        "TRANSLATED": "The parameters `$t({prop})` must be of ARRAY type"
+    },
+    "MIN": {
+        "DEFAULT": "The parameter `{property}` must be greater than {constraints.0}",
+        "TRANSLATED": "The parameter `$t({prop})` must be greater than {constraints.0}"
+    },
+    "MAX": {
+        "DEFAULT": "The parameter `{property}` must contain fewer than {constraints.0} characters",
+        "TRANSLATED": "The parameter `$t({prop})` must contain fewer than {constraints.0} characters"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "The array `{property}` must contain no more than {constraints.0} elements",
+        "TRANSLATED": "The array `$t({prop})` must contain no more than {constraints.0} elements"
+    },
+    "IS_JSON_ARRAY_STRING": {
+        "DEFAULT": "The parameter `{property}` must be a string in JSON array format",
+        "TRANSLATED": "The parameter `$t({property})` must be a string in JSON array format"
+    },
+    "DATE_NOT_STRING": {
+        "DEFAULT": "The date `{property}` must be in the format `2011-10-05T14:48:00.000Z`",
+        "TRANSLATED": "The date `$t({prop})` must be in the format `2011-10-05T14:48:00.000Z`"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT": "The parameter `{property}` must be of NUMBER type",
+        "TRANSLATED": "The parameter `$t({prop})` must be of NUMBER type"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT": "The parameter `{property}` must be of BOOLEAN type",
+        "TRANSLATED": "The parameter `$t({prop})` must be of BOOLEAN type"
+    },
+    "NOT_URL": {
+        "DEFAULT": "The parameter `{property}` must be valid URL",
+        "TRANSLATED": "The parameter `$t({prop})` must be valid URL"
+    },
+    "NOT_CONTAIN": {
+        "DEFAULT": "The parameter `{property}` must contains {constraints.0}",
+        "TRANSLATED": "The parameter `$t({prop})` must contains  must contains {constraints.0}"
+    }
+}

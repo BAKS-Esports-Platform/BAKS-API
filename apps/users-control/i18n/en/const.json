@@ -1,0 +1,8 @@
+{
+    "USERID": "user id",
+    "PERMISSION": "permission array",
+    "RESOURCE": "resource",
+    "ACCESS": "access",
+    "SEARCH_USER": "user search req",
+    "TAKE": "take"
+}

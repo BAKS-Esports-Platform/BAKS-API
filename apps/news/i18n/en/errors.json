@@ -1,0 +1,23 @@
+{
+    "LIB_ONE_NOT_FOUND": "The requested resource was not found.",
+    "LIB_UPDATE_NOT_FOUND": "The resource could not be updated because it was not found.",
+    "LIB_REMOVE_NOT_FOUND": "The resource could not be deleted because it was not found.",
+    "LIB_NOT_SUPPORTED": "This method is not supported for this object.",
+    
+    "GAME": "Game",
+    "CATEGORY": "Category",
+    "NEWS": "News",
+    "GAME_IMAGE": "Game Cover",
+    "NEWS_IMAGE": "News Cover/Illustration",
+    "UPDATE_OPERATION": "Update", 
+
+    "OPERATION": "Failed to perform operation `{operation}`. ",
+    "OBJECT": "Object `{object_res}`. ",
+
+    "BAD_REQUEST_DEF": "Failed to perform the operation. Please try again later.",
+    "IMAGE_NOT_EXIST": "One or more images were not found in the storage.",
+    "BAD_REQUEST": "$t(errors.OPERATION, {{ \"operation\": \"{operation}\" }})$t(errors.OBJECT, {{ \"object_res\": \"{object_res}\" }})Please retry the operation.",
+    "NOT_FOUND": "The object `$t({object_tran})` requested with `{request}` was not found.",
+    "FILE_NOT_UPLOAD": "The file `$t({image})` was not uploaded.",
+    "DUBLICATE": "An object `$t({object_tran})` with the name `{dublicate}` already exists in the database."
+}

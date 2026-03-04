@@ -1,0 +1,86 @@
+apiVersion: v1
+data:
+  nginx.conf: "user  nginx;\nworker_processes  auto;\n\nerror_log  /var/log/nginx/error.log
+    notice;\npid        /var/run/nginx.pid;\n\nevents {\n    worker_connections  1024;\n}\n\nhttp
+    {\n    include       /etc/nginx/mime.types;\n    default_type  application/octet-stream;\n\n
+    \   log_format  ma    '$remote_addr - $remote_user [$time_local] \"$request\"
+    '\n                      '$status $body_bytes_sent \"$http_referer\" '\n                      '\"$http_user_agent\"
+    \"$http_x_forwarded_for\"';\n\n    #access_log  /var/log/nginx/access.log  main;\n
+    \   access_log  off;\n\n    sendfile        on;\n    #tcp_nopush     on;\n\n    keepalive_timeout
+    \ 65;\n\n    gzip  on;\n\n    server {\n        listen       *:80 default_server;\n\n
+    \       location / {\n            proxy_pass http://auth:3001;\n        }\n\n
+    \       location ~ ^/auth/?(.*) {\n            proxy_next_upstream error timeout
+    http_500 http_502 http_503 http_504;\n            proxy_pass http://auth:3001;\n
+    \       }\n\n        location ~ ^/user/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            proxy_pass http://auth:3001;\n
+    \       }\n\n        location ~ ^/news/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            proxy_pass http://news:3003;\n
+    \       }\n\n        location ~ ^/blacklist/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            proxy_pass http://social:3004;\n
+    \       }\n\n        location ~ ^/friendlist/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            proxy_pass http://social:3004;\n
+    \       }\n\n        location ~ ^/requests/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            proxy_pass http://social:3004;\n
+    \       }\n\n        location ~ ^/storage/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://storage:3005;\n        }\n        \n        location
+    ~ ^/profile-settings/?(.*) {\n            proxy_next_upstream error timeout http_500
+    http_502 http_503 http_504;\n            proxy_pass http://profile:3010;\n        }\n\n
+    \       location ~ ^/generator-profile/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://profile:3010;\n        }\n\n        location
+    ~ ^/profile/?(.*) {\n            proxy_next_upstream error timeout http_500 http_502
+    http_503 http_504;\n            client_max_body_size 5m;\n            proxy_pass
+    http://profile:3010;\n        }\n\n        location ~ ^/access-permission/?(.*)
+    {\n            proxy_next_upstream error timeout http_500 http_502 http_503 http_504;\n
+    \           client_max_body_size 5m;\n            proxy_pass http://users-control:3014;\n
+    \       }\n\n        location ~ ^/control-users/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://users-control:3014;\n        }\n\n        location
+    ~ ^/promotion/?(.*) {\n            proxy_next_upstream error timeout http_500
+    http_502 http_503 http_504;\n            client_max_body_size 5m;\n            proxy_pass
+    http://promotion:3013;\n        }\n\n        location ~ ^/tournaments/?(.*) {\n
+    \           proxy_next_upstream error timeout http_500 http_502 http_503 http_504;\n
+    \           client_max_body_size 5m;\n            proxy_pass http://tournament:3040;\n
+    \       }\n\n        location ~ ^/tournament-organizator/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://tournament:3040;\n        }\n\n        location
+    ~ ^/tournament-setting/?(.*) {\n            proxy_next_upstream error timeout
+    http_500 http_502 http_503 http_504;\n            client_max_body_size 5m;\n            proxy_pass
+    http://tournament:3040;\n        }\n\n        location ~ ^/admin-tour-org/?(.*)
+    {\n            proxy_next_upstream error timeout http_500 http_502 http_503 http_504;\n
+    \           client_max_body_size 5m;\n            proxy_pass http://tournament:3040;\n
+    \       }\n\n        location ~ ^/admin-tournament/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://tournament:3040;\n        }\n\n        location
+    ~ ^/languages-control/?(.*) {\n            proxy_next_upstream error timeout http_500
+    http_502 http_503 http_504;\n            client_max_body_size 5m;\n            proxy_pass
+    http://languages:3008;\n        }\n\n        location ~ ^/game/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://games:3009;\n        }\n\n        location
+    ~ ^/server/?(.*) {\n            proxy_next_upstream error timeout http_500 http_502
+    http_503 http_504;\n            client_max_body_size 5m;\n            proxy_pass
+    http://games:3009;\n        }\n\n        location ~ ^/team/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://teams:3041;\n        }\n\n        location
+    ~ ^/rating/?(.*) {\n            proxy_next_upstream error timeout http_500 http_502
+    http_503 http_504;\n            client_max_body_size 5m;\n            proxy_pass
+    http://rating:3012;\n        }\n\n        location ~ ^/integrity/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://rating:3012;\n        }\n\n        location
+    ~ ^/report-guard/?(.*) {\n            proxy_next_upstream error timeout http_500
+    http_502 http_503 http_504;\n            client_max_body_size 5m;\n            proxy_pass
+    http://report-guard:3042;\n        }\n\n        location ~ ^/mailer/?(.*) {\n
+    \           proxy_next_upstream error timeout http_500 http_502 http_503 http_504;\n
+    \           client_max_body_size 5m;\n            proxy_pass http://mailer:3080;\n
+    \       } \n               \n        location ~ ^/tournament-matches/?(.*) {\n
+    \           proxy_next_upstream error timeout http_500 http_502 http_503 http_504;\n
+    \           client_max_body_size 5m;\n            proxy_pass http://tournament-games:3039;\n
+    \       }\n        \n        location ~ ^/history/?(.*) {\n            proxy_next_upstream
+    error timeout http_500 http_502 http_503 http_504;\n            client_max_body_size
+    5m;\n            proxy_pass http://history:3043;\n        }   \n    }\n}"
+kind: ConfigMap
+metadata:
+  creationTimestamp: null
+  name: reverse-proxy-cfg
+  namespace: baks-dev

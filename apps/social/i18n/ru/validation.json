@@ -1,0 +1,29 @@
+{
+    "GAME_NAME":"название игры",
+    "NEWS_CATEGORY": "категория",
+    "NEWS_TITLE": "заголовок",
+    "NEWS_DESCRIPTION": "Ооисание",
+    "NEWS_TEXT": "текст новости",
+    "SEO_DESC": "SEO описание",
+    "SEO_TAGS": "SEO тэги",
+    "SEO_TITLE": "SEO заголовок",    
+    "LANGUAGE":"язык",
+    "GAME_DESCRIPTION":"описание",
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметр `{property}` должен быть формата ARRAY",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата ARRAY"
+    },
+    "NOT_ENUM_LANG": "Параметр `$t(validation.LANGUAGE)` должен быть из списка допустимых языков: `{message}`",
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее {constraints.0} символов"
+    }
+}

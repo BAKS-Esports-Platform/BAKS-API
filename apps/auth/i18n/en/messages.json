@@ -1,0 +1,6 @@
+{
+    "PLATFORM_AUTH_SUCCESS": "Account `{game_resource}` successfully connected",
+    "AUTH_SUCCESS": "User successfully registered",
+    "MAIL_RECEIVE": "A message with password reset instructions has been sent to `{mail}`",
+    "PASSWORD_UPDATE_SUCCESS": "Your password has been updated successfully"
+}

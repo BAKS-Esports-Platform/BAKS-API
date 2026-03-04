@@ -1,0 +1,33 @@
+replicaCount: 1
+namespace: ""
+image: ""
+
+ghcr:
+  secretName: ghcr-secret
+
+service:
+  name: promotion
+  type: ClusterIP
+  port: 3013
+
+config:
+  envsScr: baks-promotion-dev-scr
+
+storage:
+  volumePath: /home/pillar/BAKS-API/files
+
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

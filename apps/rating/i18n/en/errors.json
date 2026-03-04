@@ -1,0 +1,28 @@
+{
+    "LIB_ONE_NOT_FOUND": "The resource for your request was not found",
+    "LIB_UPDATE_NOT_FOUND": "The resource could not be updated because it was not found",
+    "LIB_REMOVE_NOT_FOUND": "The resource could not be deleted because it was not found",
+    "LIB_NOT_SUPPORTED": "This method is not supported for this object",
+    
+    "UPDATE_OPERATION": "update",
+    "TRANS_KEY": "translation key",
+    "JSON_CREATE": "JSON creation",
+
+    "OPERATION": "Failed to perform the `{operation}` operation",
+    "OPERATION_TRANS": "Failed to perform the $t({operation}) operation",
+    "OBJECT": "Object `{object_res}`. ",
+
+    "BAD_REQUEST_E": "Failed to perform the operation. Please try again later. Error:`{error_message}`",
+    "BAD_REQUEST_DEF": "Failed to perform the operation. Please try again later",
+    "RESORS_EXIST": "$t({resours}): `{resours_name}` is already registered on the portal",
+    "UNAUTORIZED": "Incorrect email/username or password. Please try again",
+    "VERIFIED_PROB": "An error occurred while trying to verify the user",
+    "INV_INDENTITY": "An error occurred while trying to identify the user",
+
+    "BAD_REQUEST": "$t(errors.OPERATION, { \"operation\": \"{operation}\" })$t(errors.OBJECT, { \"object_res\": \"{object_res}\" })Please try the operation again",
+
+    "TABLE_NOT_EXIST": "The .csv table was not found in the storage",
+    "NOT_FOUND": "The object `$t({object_tran})` for the request `{request}` was not found",
+    "DUBLICATE": "The object `$t({object_tran}): {dublicate}` already exists in the database",
+    "WRONG_DATA": "The headers or data in the table are filled incorrectly"
+}

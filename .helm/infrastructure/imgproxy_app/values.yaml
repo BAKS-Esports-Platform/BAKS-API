@@ -1,0 +1,51 @@
+replicaCount: 1
+namespace: "baks-dev"
+image: "darthsim/imgproxy:latest"
+
+
+ingress:
+  enabled: false
+  host:
+    name: ""
+    path: "/"
+    pathType: "ImplementationSpecific"
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    kubernetes.io/ingress.class: nginx
+    nginx.ingress.kubernetes.io/proxy-body-size: 300m
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "60"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "60"
+
+
+volume:
+  containerPath: '/home:cached'
+  hostPath: '/home/pillar/BAKS-API/files/public'
+
+healthCheck:
+  cmd: ["CMD", "imgproxy", "health"]
+
+service:
+  type: ClusterIP
+  port: 8080
+
+config:
+  envsCfg: imgproxy-app-cfg
+
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

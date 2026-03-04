@@ -1,0 +1,44 @@
+replicaCount: 1
+namespace: "baks-dev"
+image: "nginx:latest"
+
+cfgs:
+  reverseCfg: reverse-proxy-cfg 
+
+ingress:
+  enabled: true
+  tls:
+    secretName: tls-dev-scr
+  host:
+    name: "api-dev.baks.gg"
+    path: "/"
+    pathType: "ImplementationSpecific"
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    kubernetes.io/ingress.class: nginx
+    nginx.ingress.kubernetes.io/proxy-body-size: 300m
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "60"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "60"
+
+service:
+  name: reverse-proxy-app
+  type: ClusterIP
+  port: 8080
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]

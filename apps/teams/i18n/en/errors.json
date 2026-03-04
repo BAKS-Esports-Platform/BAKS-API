@@ -1,0 +1,61 @@
+{
+    "LIB_ONE_NOT_FOUND": "The resource requested was not found",
+    "LIB_UPDATE_NOT_FOUND": "The resource could not be updated as it was not found",
+    "LIB_REMOVE_NOT_FOUND": "The resource could not be removed as it was not found",
+    "LIB_NOT_SUPPORTED":"This method is not supported for this object",
+    "PUBLIC_TOUR":"tournament is public",
+
+    "GUARD_FORBIDDEN_LESS_DATA":"Resource is unavailable due to lack of information",
+    "GUARD_FORBIDDEN":"Access to the resource is restricted. Contact the resource owner for access rights",
+    "GUARD_FORBIDDEN_DEF":"Access to the service is forbidden",
+    "GUARD_FORBIDDEN_TEAM_LIMIT":"Maximum number of teams you can belong to simultaneously is `{max}`",
+    
+    "ABSTRACT_NAME_DTO":"Variable Name",
+    "ABSTRACT_ID_DTO":"Variable ID",
+    "ABSTRACT_AUTHOR_DTO":"Variable Author",
+    "ABSTRACT_DESCRIPTION_DTO":"Variable Description",
+    "ABSTRACT_SERVER_DTO":"Server Value of the Variable",
+    "ABSTRACT_ADMIN_COMMENT_DTO":"Administrator Commentator",
+    "ABSTRACT_STATUS_DTO":"Variable Status",
+
+    "REASON_created": "active creation request",
+    "REASON_pending": "request under review",
+    "REASON_suspended": "suspicious activity",
+    "REASON_under_review": "review/editing",
+    "REASON_blocked": "blocked",
+    
+    "AVATAR": "Profile Picture",
+    "UPDATE_OPERATION": "Update",
+    "EMAIL": "Email",
+    "ORG_NAME":"Tournament Organizer",
+    "TOUR_NAME":"Tournament Name",
+
+    "OPERATION":"Failed to perform operation `{operation}`. ",
+    "OBJECT":"Object `{object_res}`. ",
+
+    "PLATFORM_WAS_CONNECTED": "This `{game_resource}` was previously connected by another user",
+    "BAD_REQUEST_E": "Failed to perform operation. Please try again later. Error:`{error_message}`",
+    "BAD_REQUEST_DEF": "Failed to perform operation. Please try again later",
+    "RESORS_EXIST": "$t({resours}): `{resours_name}` is already registered on the portal",
+    "NOT_VALUED_NUMBERS": "The number of participants must be a power of 2",
+    "UNAUTORIZED": "Incorrect email/username or password. Please try again",
+    "VERIFIED_PROB": "An error occurred while attempting to verify the user",
+    "INV_INDENTITY" : "An error occurred while attempting to identify the user",
+
+    "BAD_REQUEST": "$t(errors.OPERATION, {{ \"operation\": \"{operation}\" }})$t(errors.OBJECT, {{ \"object_res\": \"{object_res}\" }})Please try the operation again",
+    "NOT_FOUND": "The object `$t({object_tran})` requested by `{request}` was not found",
+    "FILE_NOT_UPLOAD": "File `$t({image})` was not uploaded",
+    "FILES_NOT_UPLOAD": "None of the files were uploaded",
+    "DUBLICATE": "An object with the name `{dublicate}` already exists",
+    "ORG_BLOCKER":"You cannot perform this operation. Reason: $t({reason}) for the organizer profile `{org}`",
+    "BLOCKED":"You cannot perform this operation. Reason: $t({reason})",
+    "SIMILARITY": "Similar $t({object}) already exists",
+    "MAX_PART": "Number of participants with current settings `{sets}` should not exceed: `{org}`",
+    "USER_NOT_EXIST": "User is not in your team",
+    "USER_EXIST": "User has been previously invited or already in your team",
+    "USER_DENIED": "You cannot make changes for this user",
+    "LEADER_DENIED": "You cannot change your role or leave the team while you are its leader", 
+    
+    "RESOLVER_EXEPTION": "Setting `{repository}` is unavailable",
+    "REPOSITORY_NOT_EXIST": "Robospy is searching for `{repository}`, maybe we'll come up with something funny!"
+}

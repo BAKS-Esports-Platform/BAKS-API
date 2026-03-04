@@ -1,0 +1,9 @@
+{
+    "USER_HEADER": "обновление шапки профиля",
+
+    "PLATFORM_AUTH_SUCCESS": "Аккаунт `{game_resource}` успешно подключен",
+    "OPERATION_SUCCESS": {
+        "DEFAULT": "Операция {property} выполнена успешно",
+        "TRANSLATED": "Операция $t({prop}) выполнена успешно."
+    }
+}

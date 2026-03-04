@@ -1,0 +1,8 @@
+{
+    "PASS_RESET": "Новый пароль отправлен вам на почту",
+    "NEWS_SUBSCRIBE": "Оставайтесь на связи с BAKS.gg",
+    "OPERATION_SUCCESS": {
+        "DEFAULT": "Операция {property} выполнена успешно",
+        "TRANSLATED": "Операция $t({prop}) выполнена успешно."
+    }
+}

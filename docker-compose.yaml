@@ -1,0 +1,297 @@
+services:
+  nginx:
+    image: nginx:latest
+    container_name: reverse_proxy
+    restart: always
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+    ports:
+      - "8080:80"
+
+  tournament-games:
+    hostname: tournament-games
+    build: 
+      context: .
+      dockerfile: ./apps/tournamentGames/Dockerfile
+      target: production
+    env_file: ./apps/tournamentGames/.env
+    restart: unless-stopped
+    ports:
+      - 3039:3039
+    depends_on:
+      - tournament
+  
+  auth: 
+    hostname: auth
+    build: 
+      context: .
+      dockerfile: ./apps/auth/Dockerfile
+      target: production
+    command: node dist/apps/auth/main
+    env_file:
+      - ./apps/auth/.env
+    ports:
+      - '3001:3001'
+  notifications: 
+    hostname: notifications
+    build: 
+      context: .
+      dockerfile: ./apps/notifications/Dockerfile
+      target: production
+    command: node dist/apps/notifications/main
+    env_file:
+      - ./apps/notifications/.env
+    ports:
+      - '3002:3002'
+  news: 
+    hostname: news
+    build: 
+      context: .
+      dockerfile: ./apps/news/Dockerfile
+      target: production
+    command: node dist/apps/news/main
+    env_file:
+      - ./apps/news/.env
+    ports:
+      - '3003:3003'
+  social:
+    hostname: social
+    build: 
+      context: .
+      dockerfile: ./apps/social/Dockerfile
+      target: production
+    command: node dist/apps/social/main
+    env_file:
+      - ./apps/social/.env
+    ports:
+      - '3004:3004'
+  storage: 
+    hostname: storage
+    build: 
+      context: .
+      dockerfile: ./apps/storage/Dockerfile
+      target: production
+    command: node dist/apps/storage/main
+    volumes:
+      - ./files:/usr/src/app/files
+    env_file:
+      - ./apps/storage/.env
+    ports:
+      - '3005:3005'
+  languages: 
+    hostname: languages
+    build: 
+      context: .
+      dockerfile: ./apps/languages/Dockerfile
+      target: production
+    command: node dist/apps/languages/main
+    volumes:
+      - ./files:/usr/src/app/files
+    env_file:
+      - ./apps/languages/.env
+    ports:
+      - '3008:3008'
+  profile: 
+    hostname: profile
+    build: 
+      context: .
+      dockerfile: ./apps/profile/Dockerfile
+      target: production
+    command: node dist/apps/profile/main
+    volumes:
+      - ./files:/usr/src/app/files
+    env_file:
+      - ./apps/profile/.env
+    ports:
+      - '3010:3010'
+  promotion: 
+    hostname: promotion
+    build: 
+      context: .
+      dockerfile: ./apps/promotion/Dockerfile
+      target: production
+    command: node dist/apps/promotion/main
+    volumes:
+      - ./files:/usr/src/app/files
+    env_file:
+      - ./apps/promotion/.env
+    ports:
+      - '3013:3013'
+  users-control: 
+    hostname: users-control
+    build: 
+      context: .
+      dockerfile: ./apps/users-control/Dockerfile
+      target: production
+    command: node dist/apps/users-control/main
+    env_file:
+      - ./apps/users-control/.env
+    ports:
+      - '3014:3014'
+  tournament: 
+    hostname: tournament
+    build: 
+      context: .
+      dockerfile: ./apps/tournament/Dockerfile
+      target: production
+    command: node dist/apps/tournament/main
+    env_file:
+      - ./apps/tournament/.env
+    ports:
+      - '3040:3040'
+  teams: 
+    hostname: teams
+    build:
+      context: .
+      dockerfile: ./apps/teams/Dockerfile
+      target: production
+    command: node dist/apps/teams/main
+    env_file:
+      - ./apps/teams/.env
+    ports:
+      - '3041:3041'
+  communication: 
+    hostname: communication
+    build: 
+      context: .
+      dockerfile: ./apps/communication/Dockerfile
+      target: production
+    command: node dist/apps/communication/main
+    env_file:
+      - ./apps/communication/.env
+    ports:
+      - '3007:3007'
+  redis_system_sub: 
+    hostname: redis_system_sub
+    build: 
+      context: .
+      dockerfile: ./apps/redis_system_sub/Dockerfile
+      target: production
+    command: node dist/apps/redis_system_sub/main
+    env_file:
+      - ./apps/redis_system_sub/.env
+  games: 
+    hostname: games
+    build:
+      context: .
+      dockerfile: ./apps/games/Dockerfile
+      target: production
+    command: node dist/apps/games/main
+    env_file:
+      - ./apps/games/.env
+    ports:
+      - '3009:3009'
+  history: 
+    hostname: history
+    build:
+      context: .
+      dockerfile: ./apps/history/Dockerfile
+      target: production
+    command: node dist/apps/history/main
+    env_file:
+      - ./apps/history/.env
+    ports:
+      - '3043:3043'
+  rating: 
+    hostname: rating
+    build:
+      context: .
+      dockerfile: ./apps/rating/Dockerfile
+      target: production
+    command: node dist/apps/rating/main
+    volumes:
+      - ./files:/usr/src/app/files
+    env_file:
+      - ./apps/rating/.env
+    ports:
+      - '3012:3012'
+  mailer: 
+    hostname: mailer
+    build: 
+      context: .
+      dockerfile: ./apps/mailer/Dockerfile
+      target: production
+    command: node dist/apps/mailer/main
+    volumes:
+      - ./files:/usr/src/app/files
+    env_file:
+      - ./apps/mailer/.env
+    ports:
+      - '3080:3080'
+  report-guard: 
+    hostname: report-guard
+    build: 
+      context: .
+      dockerfile: ./apps/report_guard/Dockerfile
+      target: production
+    command: node dist/apps/report_guard/main
+    volumes:
+      - ./files:/usr/src/app/files
+    env_file:
+      - ./apps/report_guard/.env
+    ports:
+      - '3042:3042'     
+  
+  rabbitmq:
+    image: rabbitmq:3.13-rc-management
+    hostname: rabbitmq
+    restart: always
+    environment:
+      - RABBITMQ_DEFAULT_USER=cyber
+      - RABBITMQ_DEFAULT_PASS=2544379qwer
+      - RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS=-rabbit log_levels [{connection,error},{default,error}] disk_free_limit 2147483648
+    volumes:
+      - ./rabbitmq:/var/lib/rabbitmq
+    ports:
+      - 15672:15672
+      - 5672:5672
+  redis:
+    image: redis/redis-stack:latest
+    restart: unless-stopped
+    ports:
+      - '6379:6379'
+      - '8082:8001'
+    environment:
+      REDIS_ARGS: "--requirepass somepass --notify-keyspace-events KEA"
+  postgres:
+    image: postgres:15-alpine
+    restart: always
+    command:
+      - "postgres"
+      - "-c"
+      - "max_connections=50"
+      - "-c"
+      - "shared_buffers=1GB"
+      - "-c"
+      - "effective_cache_size=2GB"
+      - "-c"
+      - "work_mem=16MB"
+      - "-c"
+      - "maintenance_work_mem=512MB"
+      - "-c"
+      - "random_page_cost=1.1"
+      - "-c"
+      - "temp_file_limit=10GB"
+      - "-c"
+      - "log_min_duration_statement=200ms"
+      - "-c"
+      - "idle_in_transaction_session_timeout=10s"
+      - "-c"
+      - "lock_timeout=1s"
+      - "-c"
+      - "statement_timeout=60s"
+      - "-c"
+      - "shared_preload_libraries=pg_stat_statements"
+      - "-c"
+      - "pg_stat_statements.max=10000"
+      - "-c"
+      - "pg_stat_statements.track=all"
+    environment:
+      POSTGRES_DB: "sleepr"
+      POSTGRES_USER: "postgres"
+      POSTGRES_PASSWORD: "2544379"
+      PGDATA: "/var/lib/postgresql/data/pgdata"
+    volumes:
+      - ./dev:/var/lib/postgresql/data
+    ports:
+      - "5431:5432"

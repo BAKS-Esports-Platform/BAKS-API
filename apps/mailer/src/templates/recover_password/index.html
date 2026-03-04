@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>{{email_title}}</title>
+    <link
+            href="https://fonts.googleapis.com/css?family=Manrope:400,600"
+            rel="stylesheet"
+    />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            width: 100%;
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .background {
+            height: 100%;
+            background: #f6f6f6;
+            padding: 20px 0;
+        }
+
+        .container {
+            padding: 16px;
+            text-align: left;
+            max-width: 560px;
+            margin: 0 auto;
+            color: #090A12;
+            background: #fff;
+            border-radius: 32px;
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .container > .header {
+            height: 149px;
+            border-radius: 20px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 0%, rgba(255, 255, 255, 0.24) 100%), #4000FF;
+        }
+
+        .container > .header > .image {
+            width: 220px;
+            height: 149px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+            position: relative;
+            top: -30px;
+        }
+
+        .container > .content {
+            margin: 28px;
+        }
+
+        .container > .content > .title {
+            margin: 28px 0;
+        }
+
+        .container > .content > .text {
+            margin: 28px 0;
+        }
+
+        .container > .content > .code {
+            border-radius: 20px;
+            padding: 20px 0;
+            font-size: 24px;
+            text-align: center;
+            background: rgba(0, 0, 0, .04);
+        }
+
+        .container > .content > .btn {
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+            color: #fff;
+            padding: 14px 0;
+            background: #6D3DFF;
+            border-radius: 16px;
+            font-size: 18px;
+            width: 100%;
+        }
+
+        .container > .footer {
+            margin: 28px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 0, 0, .15);
+        }
+
+        .container > .footer .text {
+            color: rgba(0, 0, 0, .4)
+        }
+
+        @media (max-width: 600px) {
+            .container > .content > .title {
+                font-size: 24px;
+            }
+
+            .container .content .text {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="background">
+    <div class="container">
+        <div class="header">
+            <img
+                alt="Header image"
+                class="image"
+                src="cid:vivoSecurity"
+                style="max-width: 246px; display: block; margin: 0 auto; position: static;"
+            />
+        </div>
+        <div class="content">
+            <h1 class="title">{{welcome_message}}</h1>
+            <p class="text">{{content_heading}}</p>
+            <p class="text">{{paragraph_context}}</p>
+            <a class="btn" href="{{action_url}}">{{button_text}}</a>
+        </div>
+        <div class="footer">
+            <table
+                    role="presentation"
+                    style="width: 100%"
+            >
+                <tr>
+                    <td style="width: 50%; text-align: left; vertical-align: middle">
+                        <img
+                            alt="BAKS.GG Logo"
+                            src="cid:logoMain"
+                            style="max-width: 150px; width: 100%; height: auto; display: block;"
+                        />
+                    </td>
+                    <td style="width: 50%; text-align: right; vertical-align: middle">
+                        <p class="text" style="font-size: 8px;">
+                            {{rights_reserved}} © {{year}}</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
+</body>
+</html>

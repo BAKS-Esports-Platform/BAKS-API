@@ -1,0 +1,59 @@
+replicaCount: 1
+namespace: "baks-dev"
+image: "nginx:alpine"
+
+
+
+
+cfgs:
+  ngConf: imgproxy-gateway-ng-cfg
+  imgproxyConf: imgproxy-gateway-cfg 
+
+volumes:
+  hostImgsPath: /home/pillar/BAKS-API/files/public
+  hostImgsCachePath: /home/pillar/BAKS-API/cache
+
+
+ingress:
+  tls:
+    secretName: tls-dev-secret
+  enabled: true
+  host:
+    name: "image-dev.baks.gg"
+    path: "/"
+    pathType: "ImplementationSpecific"
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    kubernetes.io/ingress.class: nginx
+    nginx.ingress.kubernetes.io/proxy-body-size: 300m
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "60"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "60"
+
+
+
+
+
+service:
+  type: ClusterIP
+  port: 80
+
+
+
+tolerations:
+  - key: "env"
+    operator: "Equal"
+    value: "dev"
+    effect: "NoExecute"
+
+affinity:
+  nodeAffinity:
+    requiredDuringSchedulingIgnoredDuringExecution:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: "app.type"
+              operator: "In"
+              values: ["api"]
+

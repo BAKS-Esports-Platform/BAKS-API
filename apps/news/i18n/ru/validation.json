@@ -1,0 +1,52 @@
+{
+    "GAME_NAME":"название игры",
+    "GAME_ID":"ID игры",
+    "CATEGORY_ID":"ID категории",
+    "NEWS_CATEGORY": "категория",
+    "NEWS_TITLE": "заголовок",
+    "NEWS_DESCRIPTION": "описание",
+    "NEWS_TEXT": "текст новости",
+    "SEO_DESC": "SEO описание",
+    "SEO_TAGS": "SEO тэги",
+    "SEO_TITLE": "SEO заголовок",    
+    "IMAGE_GAME": "игровая иллюстрация",
+    "LANGUAGE":"язык",
+    "GAME_DESCRIPTION":"описание",
+    "NEWS_IMAGE_MAIN": "обложка к новости",
+    "NEWS_IMAGE_PREV": "иллюстрация к новости",
+    "PUBLISH": "публикация",
+
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметр `{property}` должен быть формата ARRAY",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата ARRAY"
+    },
+    "NOT_ENUM_LANG": "Параметр `$t(validation.LANGUAGE)` должен быть из списка допустимых языков: `{message}`",
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее `{constraints.0}` символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее `{constraints.0}` символов"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата NUMBER",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата NUMBER"
+    },
+    "CONTAINS": {
+        "DEFAULT": "Путь к файлу `{property}` должен содержать `{constraints.0}`",
+        "TRANSLATED": "Путь к файлу `$t({prop})` должен содержать `{constraints.0}`"
+    },
+    "DATE_NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должена быть формата `2011-10-05T14:48:00.000Z`",
+        "TRANSLATED": "Параметр `$t({prop})` должена быть формата `2011-10-05T14:48:00.000Z`"
+    },
+    "DATE_NOT_AFTER": {
+        "CURRENT":  "`$t({prop})` должна быть позже текущей",
+        "COMPARE": "`$t({prop})` должна быть позже `$t({check})`"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "USER_NICKNAME": "Nickname",
+    "PASSWORDS": "Passwords",
+    
+    "LANGUAGE": "Language",
+    "FILE_TAGS": "File Tags",
+    "CUS_COMMENT": "Custom Comment",
+
+    "NOT_EMPTY": {
+        "DEFAULT": "Parameter `{property}` cannot be empty",
+        "TRANSLATED": "Parameter `$t({prop})` cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "Parameter `{property}` must be of STRING format",
+        "TRANSLATED": "Parameter `$t({prop})` must be of STRING format"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Parameters `{property}` must be of ARRAY format",
+        "TRANSLATED": "Parameters `$t({prop})` must be of ARRAY format"
+    },
+    "NOT_ENUM_LANG": "Parameter `$t(validation.LANGUAGE)` must be one of the valid languages: `{message}`",
+    "MAX": {
+        "DEFAULT": "Parameter `{property}` must contain fewer than {constraints.0} characters",
+        "TRANSLATED": "Parameter `$t({prop})` must contain fewer than {constraints.0} characters"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": " `{property}` must contain no more than {constraints.0} elements",
+        "TRANSLATED": "Array `$t({prop})` must contain no more than {constraints.0} elements"
+    }
+}

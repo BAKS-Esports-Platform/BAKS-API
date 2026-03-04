@@ -1,0 +1,22 @@
+{
+    "LIB_ONE_NOT_FOUND": "Ресурс по вашему запросу не был найден",
+    "LIB_UPDATE_NOT_FOUND": "Ресурс не удалось обновить, так как он не был найден",
+    "LIB_REMOVE_NOT_FOUND": "Ресурс не удалось удалить, так как он не был найден",
+    "LIB_NOT_SUPPORTED":"Этот метод не поддерживается для данного объекта",
+    
+    "GAME": "игра",
+    "CATEGORY": "категория",
+    "NEWS": "новость",
+    "GAME_IMAGE": "обложка игры",
+    "NEWS_IMAGE": "обложка/иллюстрация к новости",
+    "UPDATE_OPERATION": "обновление", 
+
+    "OPERATION":"Не удалось выполнить операцию `{operation}`. ",
+    "OBJECT":"Объект `{object_res}`. ",
+
+    "BAD_REQUEST_DEF": "Не удалось выполнить операцию. Повторите запрос позже",
+    "BAD_REQUEST": "$t(errors.OPERATION, {{ \"operation\": \"{operation}\" }})$t(errors.OBJECT, {{ \"object_res\": \"{object_res}\" }})Пожалуйста, повторите операцию",
+    "NOT_FOUND": "Объект `$t({object_tran})` по запросу `{request}` не найден",
+    "FILE_NOT_UPLOAD": "Файл `$t({image})` не был загружен",
+    "DUBLICATE": " Объект `$t({object_tran})` c названием `{dublicate}` уже существует в БД"
+}

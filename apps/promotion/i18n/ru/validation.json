@@ -1,0 +1,35 @@
+{
+    "NOT_EMPTY": {
+        "DEFAULT": "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "Параметр `{property}` должен быть в формате STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть в формате STRING"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметр `{property}` должен быть в формате ARRAY",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть в формате ARRAY"
+    },
+    "NOT_ENUM_LANG": "Параметр `$t(validation.LANGUAGE)` должен быть одним из следующих допустимых языков: `{message}`",
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее {constraints.0} символов"
+    },
+    "MAX_ARRAY": {
+        "DEFAULT": "Массив `{property}` должен содержать не более {constraints.0} элементов",
+        "TRANSLATED": "Массив `$t({prop})` должен содержать не более {constraints.0} элементов"
+    },
+    "NOT_ENUM": {
+        "DEFAULT": "Параметр `{property}` должен быть одним из следующих допустимых значений: `{message}`",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть одним из следующих допустимых значений: `{message}`"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT": "Параметр `{property}` должен быть в формате NUMBER",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть в формате NUMBER"
+    },
+    "NOT_BOOLEAN": {
+        "DEFAULT": "Параметр `{property}` должен быть в формате BOOLEAN",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть в формате BOOLEAN"
+    }
+}

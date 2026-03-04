@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Chart.Name }}-deployment
+  namespace: {{ .Values.namespace }}
+  labels:
+    app: {{ .Chart.Name }}-deployment
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: {{ .Chart.Name }}
+  template:
+    metadata:
+      name: {{ .Chart.Name }}
+      labels:
+        app: {{ .Chart.Name }}
+    spec:
+      containers:
+        - name: {{ .Chart.Name }}
+          image: "{{ .Values.image }}"
+          ports:
+            - name: http
+              containerPort: {{ .Values.service.port }}
+              protocol: TCP
+          volumeMounts:
+            - mountPath: /home:cached
+              name: imgs-volume
+
+            - mountPath: /etc/nginx/nginx.conf
+              subPath: nginx.conf
+              name: ng-conf
+
+            - mountPath: /etc/nginx/nginx.d/imgproxy.conf
+              subPath: imgproxy.conf
+              name: imgproxy-conf
+
+            - mountPath: /var/cache/nginx/imgproxy:delegated
+              name: imgs-cache
+          env:
+            - name: NGINX_ENTRYPOINT_QUIET_LOGS
+              value: "1"
+      volumes:
+        - name: imgs-volume
+          hostPath:
+            path: {{ .Values.volumes.hostImgsPath }}
+            type: Directory
+        - name: ng-conf
+          configMap:
+            name: {{ .Values.cfgs.ngConf }}
+        - name: imgproxy-conf
+          configMap:
+            name: {{ .Values.cfgs.imgproxyConf }}
+        - name: imgs-cache
+          path: {{ .Values.volumes.hostImgsCachePath }}
+
+      {{- with .Values.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+  revisionHistoryLimit: 3

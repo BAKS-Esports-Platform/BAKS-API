@@ -1,0 +1,30 @@
+{
+    "USER_NICKNAME":"Никнейм",
+    "PASSWORDS": "Пароли",
+    
+    "GAME_NAME":"Название игры",
+    "LANGUAGE":"Язык",
+
+
+    "NOT_STRONG_PASSWORD": "Ваш `Пароль` должен быть не короче 8 символов и содержать одну цифру и одну заглавную букву",
+    "NOT_MATCH": "Введенные вами `$t({prop})` не совпадают",
+    "NOT_EMAIL": "Введенная вами информация `{value}` не соответвует формату почты",
+
+    "NOT_EMPTY": {
+        "DEFAULT":  "Параметр `{property}` не может быть пустым",
+        "TRANSLATED": "Параметр `$t({prop})` не может быть пустым"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "Параметр `{property}` должен быть формата STRING",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата STRING"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "Параметр `{property}` должен быть формата ARRAY",
+        "TRANSLATED": "Параметр `$t({prop})` должен быть формата ARRAY"
+    },
+    "NOT_ENUM_LANG": "Параметр `$t(validation.LANGUAGE)` должен быть из списка допустимых языков: `{message}`",
+    "MAX": {
+        "DEFAULT": "Параметр `{property}` должен содержать менее {constraints.0} символов",
+        "TRANSLATED": "Параметр `$t({prop})` должен содержать менее {constraints.0} символов"
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "GAME_NAME":"game name",
+    "GAME_ID":"game ID",
+    "CATEGORY_ID":"category ID",
+    "NEWS_CATEGORY": "category",
+    "NEWS_TITLE": "title",
+    "NEWS_DESCRIPTION": "description",
+    "NEWS_TEXT": "news text",
+    "SEO_DESC": "SEO description",
+    "SEO_TAGS": "SEO tags",
+    "SEO_TITLE": "SEO title",    
+    "IMAGE_GAME": "game illustration",
+    "LANGUAGE":"language",
+    "GAME_DESCRIPTION":"description",
+    "NEWS_IMAGE_MAIN": "news cover",
+    "NEWS_IMAGE_PREV": "news illustration",
+    "PUBLISH": "publication",
+
+    "NOT_EMPTY": {
+        "DEFAULT":  "The `{property}` parameter cannot be empty",
+        "TRANSLATED": "The `$t({prop})` parameter cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT":  "The `{property}` parameter must be a STRING",
+        "TRANSLATED": "The `$t({prop})` parameter must be a STRING"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "The `{property}` parameter must be an ARRAY",
+        "TRANSLATED": "The `$t({prop})` parameter must be an ARRAY"
+    },
+    "NOT_ENUM_LANG": "The `$t(validation.LANGUAGE)` parameter must be from the list of valid languages: `{message}`",
+    "MAX": {
+        "DEFAULT": "The `{property}` parameter must contain less than `{constraints.0}` characters",
+        "TRANSLATED": "The `$t({prop})` parameter must contain less than `{constraints.0}` characters"
+    },
+    "NOT_NUMBER": {
+        "DEFAULT":  "The `{property}` parameter must be a NUMBER",
+        "TRANSLATED": "The `$t({prop})` parameter must be a NUMBER"
+    },
+    "CONTAINS": {
+        "DEFAULT": "The file path `{property}` must contain `{constraints.0}`",
+        "TRANSLATED": "The file path `$t({prop})` must contain `{constraints.0}`"
+    },
+    "DATE_NOT_STRING": {
+        "DEFAULT":  "The `{property}` parameter must be in the format `2011-10-05T14:48:00.000Z`",
+        "TRANSLATED": "The `$t({prop})` parameter must be in the format `2011-10-05T14:48:00.000Z`"
+    },
+    "DATE_NOT_AFTER": {
+        "CURRENT":  "`$t({prop})` must be later than the current time",
+        "COMPARE": "`$t({prop})` must be later than `$t({check})`"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "USER_NICKNAME": "Nickname",
+    "PASSWORDS": "Passwords",
+    
+    "GAME_NAME": "Game Name",
+    "LANGUAGE": "Language",
+
+
+    "NOT_STRONG_PASSWORD": "Your `Password` must be at least 8 characters long and contain one digit and one uppercase letter",
+    "NOT_MATCH": "The entered `{prop}` do not match",
+    "NOT_EMAIL": "The information you entered, `{value}`, does not match the email format",
+
+    "NOT_EMPTY": {
+        "DEFAULT": "`{property}` cannot be empty",
+        "TRANSLATED": "`$t({prop})` cannot be empty"
+    },
+    "NOT_STRING": {
+        "DEFAULT": "`{property}` must be of STRING format",
+        "TRANSLATED": "`$t({prop})` must be of STRING format"
+    },
+    "NOT_ARRAY": {
+        "DEFAULT": "`{property}` must be of ARRAY format",
+        "TRANSLATED": "`$t({prop})` must be of ARRAY format"
+    },
+    "NOT_ENUM_LANG": "`$t(validation.LANGUAGE)` must be from the list of valid languages: `{message}`",
+    "MAX": {
+        "DEFAULT": "`{property}` must contain less than {constraints.0} characters",
+        "TRANSLATED": "`$t({prop})` must contain less than {constraints.0} characters"
+    }
+}
